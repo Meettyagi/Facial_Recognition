@@ -1,0 +1,34 @@
+{
+    "name": "facerecomobile",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "android": "react-native run-android",
+        "ios": "react-native run-ios",
+        "start": "react-native start",
+        "test": "jest"
+    },
+    "dependencies": {
+        "react": "18.2.0",
+        "react-native": "0.73.2",
+        "react-native-vision-camera": "^3.8.2",
+        "react-native-fs": "^2.20.0",
+        "@react-native-async-storage/async-storage": "^1.21.0",
+        "axios": "^1.6.5"
+    },
+    "devDependencies": {
+        "@babel/core": "^7.23.7",
+        "@babel/preset-env": "^7.23.7",
+        "@babel/runtime": "^7.23.7",
+        "@react-native/babel-preset": "0.73.19",
+        "@react-native/metro-config": "0.73.3",
+        "@react-native/typescript-config": "0.73.1",
+        "@types/react": "^18.2.48",
+        "@types/react-native": "^0.73.0",
+        "metro-react-native-babel-preset": "^0.77.0",
+        "typescript": "5.3.3"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}
